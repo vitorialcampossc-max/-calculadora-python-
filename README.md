@@ -12,14 +12,14 @@ Meu primeiro projeto de prática em Python: uma calculadora que funciona pelo te
 
 ## Como executar
 
-Com o Python 3 instalado, abra o terminal na pasta do projeto e execute:
+Com o Pythoninstalado, abra um terminal na pasta do projeto e execute o comando abaixo:
 
 ```bash
 python calculadora.py
 ```
 
 No Windows, também é possível usar `py calculadora.py`.
-Não é necessário instalar bibliotecas.
+Não é necessário instalar nenhuma bibliotecas.
 
 ## Exemplo
 
@@ -44,7 +44,3 @@ Resultado: 12.5
 - `while`, `break` e `continue` para controlar o menu.
 - Funções para organizar o código.
 - `try` e `except` para tratar erros.
-
-## Como colocar no GitHub
-
-Crie um repositório chamado `calculadora-python` no GitHub. Na página do repositório, use a opção de enviar arquivos e envie `calculadora.py`, `README.md` e `.gitignore` desta pasta. Depois, confirme o commit com uma mensagem como `Adiciona calculadora em Python`.
