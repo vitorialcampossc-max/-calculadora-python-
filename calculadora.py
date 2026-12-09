@@ -1,4 +1,4 @@
-"""Uma calculadora simples para praticar Python no terminal."""
+"""Uma calculadora simples que fiz para praticar Python no terminal."""
 
 
 def calcular(numero1, numero2, operacao):
